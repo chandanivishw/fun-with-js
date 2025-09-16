@@ -1,0 +1,42 @@
+body {
+    text-align: center;
+    font-style: oblique;
+    width: 100vw;
+    height: 100vh;
+}
+
+button {
+    background-color: orange;
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: none;
+}
+
+.changeBgCon {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    color: green;
+}
+
+/* by js */
+.change-mode {
+    background-color: black;
+    color: green;
+}
+
+.change-mode hr {
+    color: aliceblue;
+}
+
+.highlight {
+    background-color: aquamarine;
+
+}
+
+.randomDivStyle {
+    padding: 2rem;
+    margin-top: 1rem;
+    background-color: orange;
+    color: green;
+}
